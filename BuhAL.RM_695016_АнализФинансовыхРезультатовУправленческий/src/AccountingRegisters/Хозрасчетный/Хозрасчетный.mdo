@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccountingRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="44b51837-ca10-4186-8e31-0c83c73b5a34" extendedConfigurationObject="7b248429-2107-4371-b371-a099028cd179">
+  <producedTypes>
+    <selectionType typeId="b46acefa-585b-49b3-a211-bc268d55235b" valueTypeId="522e94e9-436d-43d7-bd45-7428a9a0b0cf"/>
+    <listType typeId="13115677-7814-46d9-930b-c04bc80726a1" valueTypeId="121a941d-c526-4d7b-a516-4573b6280dd3"/>
+    <managerType typeId="7cd7f719-62aa-452a-9404-efef7c29d144" valueTypeId="7dddf66b-be23-40a7-b6dd-2b44784f15dc"/>
+    <recordSetType typeId="882c4452-00e9-4c93-8dbe-24440799c968" valueTypeId="8b652152-a972-4277-8ae8-1df29d4db2a8"/>
+    <recordKeyType typeId="c7151d09-f0b0-46ad-9159-905bddee40e8" valueTypeId="0e60ec90-d99d-471f-9579-ff730fb6b8f3"/>
+    <recordType typeId="8043adab-2e49-4d8d-b6da-937fd71bd6b6" valueTypeId="e6556692-be72-43a3-933d-1a616872471d"/>
+    <extDimensionsType typeId="c22860f2-2d0b-47f6-89e9-5e4cf0aa185a" valueTypeId="23f9b548-72a7-4f1c-a00c-e7582113e9c9"/>
+  </producedTypes>
+  <name>Хозрасчетный</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccountingRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <chartOfAccounts>Checked</chartOfAccounts>
+    <correspondence>Checked</correspondence>
+  </extension>
+  <chartOfAccounts>ChartOfAccounts.Хозрасчетный</chartOfAccounts>
+  <correspondence>true</correspondence>
+  <dimensions uuid="dc41a411-d06e-40e7-894c-a9113908db96" extendedConfigurationObject="4d42e16e-f450-41a3-a9c4-4f0d0844392a">
+    <name>Организация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:AccountingRegisterDimensionExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Организации</type>
+        </types>
+      </typeExtension>
+      <balance>Checked</balance>
+    </extension>
+    <balance>true</balance>
+  </dimensions>
+  <dimensions uuid="559b536d-5940-45e6-b20f-00934cf73fd2" extendedConfigurationObject="ca26a990-8c83-42b1-b897-ac03915490ea">
+    <name>Подразделение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:AccountingRegisterDimensionExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ПодразделенияОрганизаций</type>
+        </types>
+      </typeExtension>
+      <balance>Checked</balance>
+    </extension>
+  </dimensions>
+  <resources uuid="6811dd3f-4b29-43de-a385-6a8d23d457da" extendedConfigurationObject="3656a8da-a29d-4315-b78f-48d379d4b712">
+    <name>Сумма</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:AccountingRegisterResourceExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </typeExtension>
+      <balance>Checked</balance>
+    </extension>
+    <balance>true</balance>
+  </resources>
+</mdclass:AccountingRegister>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dc3ab96f-3c87-4943-a7ba-a2419c227b82" extendedConfigurationObject="538a3286-90a6-4b62-a29d-07014520239a">
+  <producedTypes>
+    <objectType typeId="f9a6a893-4b44-4bf8-b3cf-e64a3b2605c1" valueTypeId="a3c035c0-948d-452d-afc6-90251b222bda"/>
+    <refType typeId="286068d3-ea45-46ea-a508-7ba30de748a0" valueTypeId="31a015ad-14a0-420e-9a81-6f36eeb8f2c5"/>
+    <selectionType typeId="7260bacc-7fb0-4aea-870b-2c0b643acd14" valueTypeId="aab33c5e-2928-40d0-8baf-2e4649ff58cb"/>
+    <listType typeId="6279954f-05d4-4e96-b58b-9b31d49043ff" valueTypeId="ad061aab-8d52-4f34-b16f-1da9ff5d1fb8"/>
+    <managerType typeId="b2302614-3203-43a7-8b15-01e39babfead" valueTypeId="b3e20b58-77e7-438c-89fc-4ce1b9666b0b"/>
+  </producedTypes>
+  <name>СтатьиЗатрат</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

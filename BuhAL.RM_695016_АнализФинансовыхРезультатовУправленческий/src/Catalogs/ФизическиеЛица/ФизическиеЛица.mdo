@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f887e7c5-c717-4d23-a511-ee4ced5f9883" extendedConfigurationObject="9e9264c4-8a41-4db8-8562-c562e38975b8">
+  <producedTypes>
+    <objectType typeId="52673173-49b1-4993-9439-e4bc6428d4b7" valueTypeId="84464c0f-9cbe-4df5-bc13-eaec624912e3"/>
+    <refType typeId="c27da7b8-ca1a-4b3e-b197-f5af2154804f" valueTypeId="8ba3dc07-a2d4-417f-9993-d608edd7552f"/>
+    <selectionType typeId="65c9904b-351d-4ea5-bb36-f2b41a432e96" valueTypeId="1bebfadb-4af5-4f10-88c6-311b32f66389"/>
+    <listType typeId="d7c00a91-f31f-485f-89b5-2201b8ec365f" valueTypeId="8acb6850-7330-46d5-8a94-783c51cefae6"/>
+    <managerType typeId="b1ecc894-60ac-43ae-ab73-aaa9da9dec98" valueTypeId="818395a6-06d8-4de5-ac40-30492d1cdae2"/>
+  </producedTypes>
+  <name>ФизическиеЛица</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

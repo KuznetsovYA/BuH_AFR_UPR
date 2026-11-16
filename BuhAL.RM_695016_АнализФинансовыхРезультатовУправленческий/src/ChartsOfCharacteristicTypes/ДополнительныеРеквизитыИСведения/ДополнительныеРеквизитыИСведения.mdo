@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="467e728b-75e0-4520-8bdb-30f604c2682b" extendedConfigurationObject="1055d15b-8cb5-4ff0-a526-7fd20a08a96c">
+  <producedTypes>
+    <objectType typeId="88cd2224-edf7-4d58-8547-7934a9d7f3c6" valueTypeId="617b87b8-e9d7-4e7d-a3cc-c3207f23ed99"/>
+    <refType typeId="083e0428-b9d7-4076-8298-3fc4168cd094" valueTypeId="4cd7f00b-199d-48de-848b-a2bdc7632598"/>
+    <selectionType typeId="9efbe358-0279-4859-94ac-6876ce2f2b65" valueTypeId="82e7ef31-1474-4b4a-8053-1c083dd62074"/>
+    <listType typeId="93801cca-8f8a-4e6e-8bdb-49973af04542" valueTypeId="4f9afc14-37e4-4b26-b965-84e1f0f9e994"/>
+    <managerType typeId="949b0f57-256a-42e7-8fc3-a51189cb4616" valueTypeId="0059bc49-5e0d-4ba5-bd84-aa9966c73cd9"/>
+    <containerType typeId="5d6b7cf5-0e18-4fe6-9d5f-06ed53423e00" valueTypeId="a06fbb2c-b306-4cd5-9e28-93a381205ae8"/>
+  </producedTypes>
+  <name>ДополнительныеРеквизитыИСведения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ChartOfCharacteristicTypesExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+  <attributes uuid="79014ed8-a7bc-4319-bee6-305b4d541396" extendedConfigurationObject="8adebe50-a946-40c2-9258-b17efe787e0e">
+    <name>Имя</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:ChartOfCharacteristicTypes>

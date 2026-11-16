@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="de517b79-b1b2-4114-8c01-98974ff2e280" extendedConfigurationObject="40fc6a06-ee58-4663-93bb-96fd3c2a1f5a">
+  <producedTypes>
+    <selectionType typeId="31a3451d-c26c-4ad0-a88f-fabe1cba288c" valueTypeId="2e30e5d5-ddf6-409d-8fd6-43dfe31c3e53"/>
+    <listType typeId="ea03df27-ff0e-47a6-b3ea-b36981a91e1c" valueTypeId="7ac9d3cc-9393-4e2f-9d6f-ffc74b2217f4"/>
+    <managerType typeId="2d67a00f-0511-47a3-b084-e5e1c06e91cf" valueTypeId="7d6f0b80-5c48-4434-8104-2d5cf3c819c1"/>
+    <recordSetType typeId="8012886e-7a3e-4be8-9aba-afa5dc3fe81d" valueTypeId="d1720b1e-a294-41d5-8bba-569e5d9b79f7"/>
+    <recordKeyType typeId="86a73d37-ae81-4345-ae55-93aeb29a59cc" valueTypeId="7026ebb1-009e-48ef-abd5-a72c16dd2f9a"/>
+    <recordType typeId="3c36120c-7dc3-4d1d-9322-6bb8a5d02397" valueTypeId="98fccd98-0f67-4a99-843b-39e5e957aa52"/>
+    <recordManagerType typeId="ffc8e14c-e1a4-467c-97a5-9addb0edd8d8" valueTypeId="97e105db-9698-4820-a121-33f301a52c28"/>
+  </producedTypes>
+  <name>ПорядокОтраженияЗарплатыВБухУчете</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="12ddd9d4-ff2b-44d8-9620-51b0532154c8" extendedConfigurationObject="a830d9ae-e5af-4331-940a-0e574e755ee9">
+    <name>Счет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>ChartOfAccountsRef.Хозрасчетный</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="7972eb7c-bf66-4d49-8180-5c1bfda5e8f5" extendedConfigurationObject="8b1e9bd3-3551-4d52-8f1c-b8feed4660fb">
+    <name>Субконто1</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Characteristic.ВидыСубконтоХозрасчетные</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="5ca7dbdd-fdf0-435e-94a8-d9a3aa2d4f86" extendedConfigurationObject="86f09296-7548-498f-b813-3ae8840fb50f">
+    <name>СпособОтраженияЗарплатыВБухУчете</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СпособыОтраженияЗарплатыВБухУчете</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

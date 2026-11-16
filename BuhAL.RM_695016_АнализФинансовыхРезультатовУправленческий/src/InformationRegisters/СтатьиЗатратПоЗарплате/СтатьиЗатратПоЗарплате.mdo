@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e1b95300-cdd2-4f9f-8277-405f41386c4e" extendedConfigurationObject="01679d6f-e050-4dc0-942d-c0c031ee99a4">
+  <producedTypes>
+    <selectionType typeId="a79ffa23-b65a-4d1a-9815-9bccaae21eea" valueTypeId="396a1ea4-a435-465f-ab2d-5f1405b4e869"/>
+    <listType typeId="2ec499f7-5ff4-47f9-90bf-62d23f4a860a" valueTypeId="f12a6ac8-ee00-4bdd-afd7-9c936a0acd69"/>
+    <managerType typeId="6bc4abae-3b66-48ce-9cd8-d592f70abeeb" valueTypeId="b4ac60a6-36b2-438d-bf4b-70e5677492bb"/>
+    <recordSetType typeId="86a10bf9-2f80-4a7c-8558-8266457867df" valueTypeId="c072eaa6-bd08-49e7-a348-a15cba488d7b"/>
+    <recordKeyType typeId="7686d9fa-fad1-42e3-a4a3-c5a5ea5398fe" valueTypeId="a8653823-4a45-4c55-9f70-7174bbc10cf5"/>
+    <recordType typeId="e6c89970-0548-402f-83fa-468ba62beff0" valueTypeId="4e757a4f-4d58-4ff2-8510-0c378f0fc014"/>
+    <recordManagerType typeId="94ac305f-cf64-494d-ab2c-6f54a3677f55" valueTypeId="49fd732d-7dfa-47bf-b045-d09c2bad3b88"/>
+  </producedTypes>
+  <name>СтатьиЗатратПоЗарплате</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="4686c655-0fee-4271-b815-a90f8c597827" extendedConfigurationObject="c38263fe-1743-4a4c-b0c3-aa5cd27edfa0">
+    <name>СтатьяЗатрат</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтатьиЗатрат</type>
+        </types>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ПрочиеДоходыИРасходы</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="72f61e05-57d4-4f9a-a199-f26764ea97e1" extendedConfigurationObject="55457b99-0eaf-417c-9025-e878d46140c9">
+    <name>СтатьяЗатратНачисления</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтатьиЗатрат</type>
+        </types>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ПрочиеДоходыИРасходы</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="04142ccb-d253-4950-96c7-d2dbdcb8f7cd" extendedConfigurationObject="d9acc95d-fcd5-40a2-8f65-89e6bb61ee83">
+    <name>ВидСтатьиЗатрат</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ВидыДополнительныхСтатейЗатрат</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

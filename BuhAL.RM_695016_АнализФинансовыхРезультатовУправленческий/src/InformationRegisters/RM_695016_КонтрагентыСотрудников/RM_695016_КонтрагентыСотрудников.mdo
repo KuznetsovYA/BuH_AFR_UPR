@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f5f9091-ac5a-4ba9-bad8-c30576ad490d">
+  <producedTypes>
+    <selectionType typeId="65d1a676-9cff-45ad-898c-13035cd841e1" valueTypeId="6dc4143d-335a-4e51-965b-1881d360f431"/>
+    <listType typeId="3bca2c20-9b2d-4a13-b628-8b494dbcef6c" valueTypeId="87d65f4c-dc65-4660-9573-dcf7b7acd11b"/>
+    <managerType typeId="1479cc41-810b-4971-83d8-e92d7213f318" valueTypeId="5b903825-004f-4f5c-a26a-a66dff4cf800"/>
+    <recordSetType typeId="cb5118e1-a4c8-45ca-ab39-be16dd579074" valueTypeId="70eaf40e-4971-4b54-aafb-d6625895beb4"/>
+    <recordKeyType typeId="ff3143fa-46ba-423d-adb1-f1ed09792901" valueTypeId="31493440-e9cb-4149-800d-3c58e0be476b"/>
+    <recordType typeId="6d7bb8c4-03a3-4847-877c-2fee7441eee0" valueTypeId="66ee74ac-9490-49c9-a82b-6a42ae5f245b"/>
+    <recordManagerType typeId="53f33ed4-1ff8-4e10-a58e-9908cc6bf1b4" valueTypeId="834f73de-774c-431d-bd3d-1ab7a896c646"/>
+  </producedTypes>
+  <name>RM_695016_КонтрагентыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контрагенты сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.RM_695016_КонтрагентыСотрудников.Form.ФормаЗаписи</defaultRecordForm>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Контрагент сотрудника</value>
+  </recordPresentation>
+  <resources uuid="629d3dad-f82c-4a2c-900c-1b0f3dac1cff">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="8bd70dae-edab-4124-9c99-ab957bb46152">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="2893e8eb-8148-4013-b7ff-b7e066e0cbf7">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

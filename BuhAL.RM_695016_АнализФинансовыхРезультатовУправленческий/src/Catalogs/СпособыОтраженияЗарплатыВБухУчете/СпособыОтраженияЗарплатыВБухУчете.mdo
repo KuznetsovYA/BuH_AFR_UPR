@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d480382b-ccf0-4bc1-8647-f7c5ef9db95c" extendedConfigurationObject="4e287843-931a-4dd2-9ed1-be19cba80225">
+  <producedTypes>
+    <objectType typeId="573b37c8-1a4b-44ae-8975-1a90dcb919ca" valueTypeId="c43e2b7d-329a-4d65-bcd6-06fbbbf05a9b"/>
+    <refType typeId="69b0476c-28d7-422b-afde-f3fe0cbc2790" valueTypeId="6a902226-55ec-44a8-9cb9-89eb367031f9"/>
+    <selectionType typeId="2eb11503-97fb-4703-b073-2711652543ac" valueTypeId="d08faab9-aa65-46a4-a0a5-603a29afdcb5"/>
+    <listType typeId="d9da890b-9e58-4107-bda3-841992a9898b" valueTypeId="4a683073-a12c-4dd7-a411-0cc929436d80"/>
+    <managerType typeId="3d456607-0b5b-45fe-a0ed-bf46d8a39d73" valueTypeId="71310002-45b1-4865-9f83-08f3bbf4ed7a"/>
+  </producedTypes>
+  <name>СпособыОтраженияЗарплатыВБухУчете</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

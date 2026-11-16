@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b61560ed-bc50-4365-99d2-f0491de0ef11" extendedConfigurationObject="d27fea8b-73d0-4c0a-92d9-3480c7104618">
+  <producedTypes>
+    <objectType typeId="386c9b8d-4ae6-4350-b902-32f2a25c0f6e" valueTypeId="a625cfec-1b62-4965-af1f-e04f9bf2142f"/>
+    <refType typeId="f7f1dfee-32d4-418d-b4bd-c7fc5a9ddb97" valueTypeId="230c63a1-2737-47b0-8fb4-b32aed827ae3"/>
+    <selectionType typeId="bfbc69c3-6be6-40ae-989a-f1518382b082" valueTypeId="0fb9596a-b167-4c77-bc54-a4183bbb7828"/>
+    <listType typeId="b85b3a5a-4baf-4c37-baae-5ee35fad1e75" valueTypeId="c7887e15-36e6-48ec-b49b-a036f68c739f"/>
+    <managerType typeId="09969fa4-fc7e-46f6-a7a4-9f25eac04fee" valueTypeId="3769f484-f48b-4c68-ab07-de11885bc6f3"/>
+  </producedTypes>
+  <name>ОтражениеЗарплатыВБухучете</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="9e4463b0-231f-4937-a597-cdf004a6e1ea" extendedConfigurationObject="4b4ef189-f87e-41f3-a07e-e10fd8b4f34e">
+    <name>ПериодРегистрации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="574b3f78-3cf2-4d59-add8-9ead01e3f61a" extendedConfigurationObject="12660057-b991-4cf4-b42e-dc457b223f63">
+    <name>Организация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Организации</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <tabularSections uuid="5ec77291-aa96-4efa-bdd8-af7d78917dc2" extendedConfigurationObject="4116213b-ca42-4900-ae02-d73bc78b1d82">
+    <producedTypes>
+      <objectType typeId="3c3095f8-c5d5-414c-a744-a018069fff24" valueTypeId="c9e1a66f-fd76-4ac8-9db9-bdb27c3d53b5"/>
+      <rowType typeId="baa49e69-bbbd-44bc-b554-555ee0571cdd" valueTypeId="061fefe5-c4bb-47ac-9a88-9de65a178213"/>
+    </producedTypes>
+    <name>НачисленнаяЗарплатаИВзносы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="29e78e0d-1101-40b6-bd8a-572351c5fbe8" extendedConfigurationObject="9404d689-ed6d-43ec-8210-ece08e31323a">
+      <name>Сумма</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Number</type>
+          </types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="d4d23b9e-ebc6-4d0d-af44-cbae3752fc9a" extendedConfigurationObject="ba43ef31-9a2a-4b36-b155-1ff9e9463dc0">
+      <name>ФизическоеЛицо</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.ФизическиеЛица</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="90a329dc-b2db-4c7d-9f8a-471f3c32a31c" extendedConfigurationObject="983a1f91-a3d8-4cce-a056-637efff240a2">
+      <name>ФССНесчастныеСлучаи</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Number</type>
+          </types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="08f19e2a-d82a-4ffc-9c78-a11d7935e14e" extendedConfigurationObject="84d05234-b672-4daf-a3da-f5f0be59c3ee">
+      <name>СпособОтраженияЗарплатыВБухучете</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.СпособыОтраженияЗарплатыВБухУчете</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="800fe4fd-7ce4-4359-a807-25fff3357019" extendedConfigurationObject="140c6cf2-2baa-43fd-b8e0-52eacb022282">
+      <name>Подразделение</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.ПодразделенияОрганизаций</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="c41aa657-b396-4f33-aba1-c68e9a0a348a" extendedConfigurationObject="aedb9e65-5cde-4c47-ab16-b99228fec05e">
+      <name>ВзносыПоЕдиномуТарифу</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Number</type>
+          </types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="8d491b94-6a24-41e5-9d72-20b0cec3b83a" extendedConfigurationObject="7586ed9f-f251-48be-896e-85420baa1e9e">
+      <name>ПериодПринятияРасходов</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Date</type>
+          </types>
+          <dateQualifiers>
+            <dateFractions>Date</dateFractions>
+          </dateQualifiers>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9b31b413-6390-4f1f-a92f-9aa37df1e69e" extendedConfigurationObject="e15b40d3-747a-4516-bd43-469db8e9da3b">
+  <producedTypes>
+    <refType typeId="b96f13a9-8187-4c98-8b48-812771706475" valueTypeId="fac68765-5ae6-424b-810d-31b04282f9a3"/>
+    <listType typeId="553b033f-409e-46ba-bc7b-f1e67d0b3526" valueTypeId="c133fd92-9054-4d3e-a442-e0b5b3ec4527"/>
+    <managerType typeId="8683c312-a264-404b-b47b-19122e4583a4" valueTypeId="70e29e5f-2b99-4934-8e3c-7abc96f9714f"/>
+  </producedTypes>
+  <name>ВидыДоговоровКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

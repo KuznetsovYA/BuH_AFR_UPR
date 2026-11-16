@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="68b7917c-a0bf-44dc-8a52-2d80052596dc" extendedConfigurationObject="46d9709b-4192-401b-bf2f-12b93eb1842b">
+  <producedTypes>
+    <objectType typeId="ed58b564-4e71-4350-8ac4-f827c23b233d" valueTypeId="31309c67-8623-494b-af28-1cca4186cadd"/>
+    <refType typeId="0ee49fd6-423f-49a6-bb2d-34333e4c5c64" valueTypeId="b7709b0e-8f3e-44e2-b827-592542430f67"/>
+    <selectionType typeId="d423aada-41f8-408a-a766-66d5d7200483" valueTypeId="791ad555-1ff6-4730-8876-8dd723092cf8"/>
+    <listType typeId="6a5d1422-707c-447e-a81c-6ccc9558acea" valueTypeId="05da980d-49d7-4178-bd19-13794e2802d2"/>
+    <managerType typeId="3d7a40f2-448f-4d4b-ba9f-f1b1c09cccaa" valueTypeId="8e4fce8d-c9cb-4e8b-a989-ece89239b754"/>
+    <containerType typeId="e8cbe95a-b9ed-4a7a-a926-a6ca3eb3f0f1" valueTypeId="f7056958-465b-44b0-afe8-bd61c12defc5"/>
+  </producedTypes>
+  <name>ВидыСубконтоХозрасчетные</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ChartOfCharacteristicTypesExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Checked</descriptionLength>
+    <predefined>Checked</predefined>
+  </extension>
+  <codeLength>5</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <predefined>
+    <items id="6a6ada17-52bb-4311-b1cc-cf7913896204">
+      <name>СтатьиЗатрат</name>
+      <description>Статьи затрат</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code>00007</code>
+      <type>
+        <types>CatalogRef.СтатьиЗатрат</types>
+      </type>
+    </items>
+    <items id="ecf36c81-b420-4adc-bd71-71c85f3a706f">
+      <name>ПрочиеДоходыИРасходы</name>
+      <description>Прочие доходы и расходы</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code>00013</code>
+      <type>
+        <types>CatalogRef.ПрочиеДоходыИРасходы</types>
+      </type>
+    </items>
+    <items id="18537f4c-ae2b-4974-8bff-17b395137cc5">
+      <name>РеализуемыеАктивы</name>
+      <description>Реализуемые активы</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code>00055</code>
+      <type/>
+    </items>
+    <items id="80d1631b-cf44-4aaa-9efe-a4e4fe521319">
+      <name>Договоры</name>
+      <description>Договоры</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code>00016</code>
+      <type>
+        <types>CatalogRef.ДоговорыКонтрагентов</types>
+      </type>
+    </items>
+    <items id="ac901067-a86f-48d4-93e0-bc525fc3dbe0">
+      <name>Контрагенты</name>
+      <description>Контрагенты</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code>00005</code>
+      <type>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+    </items>
+  </predefined>
+</mdclass:ChartOfCharacteristicTypes>

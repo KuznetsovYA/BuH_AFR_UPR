@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="08fd13b5-4c1d-4c9c-8e2c-0e3129b85f56" extendedConfigurationObject="3ad5d8a7-3071-46aa-aebf-306bdb67983b">
+  <producedTypes>
+    <selectionType typeId="3ebe4faf-b607-4f93-b75c-116c4ad34d23" valueTypeId="dff191ef-6bf5-4c26-af08-134369f3b579"/>
+    <listType typeId="d866e395-f779-46b8-8630-791ac99fb58b" valueTypeId="c336d661-5067-4081-bdd4-e8af3d930b4b"/>
+    <managerType typeId="bbcaa426-1940-4e7a-97ec-5fe26888b4bb" valueTypeId="a4edac2a-3e74-4ae5-a1ea-16cf729e00f6"/>
+    <recordSetType typeId="c809c4da-6d9f-4347-a923-f452e32b63ae" valueTypeId="7843e79f-5d54-482e-b0da-5a8b014566b6"/>
+    <recordKeyType typeId="1e7bc62e-3aea-49b1-a31b-02c0a8e9e39b" valueTypeId="fa30ef5a-4967-4e56-aa18-7e7eba92ce62"/>
+    <recordType typeId="f2a8af34-2f71-4ac3-80bb-16cdbc85da79" valueTypeId="4b5d15b2-8e4c-4b84-a821-fa7a18b1ae0c"/>
+    <recordManagerType typeId="c8275ace-645e-46b9-868c-7173f247081d" valueTypeId="deefa72a-06f3-4e44-a5cf-7567decfd486"/>
+  </producedTypes>
+  <name>ДополнительныеСведения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="c62350a7-e8aa-47a7-9b4c-76421e69dabf" extendedConfigurationObject="ab7ef662-71c1-4d51-9f0f-ea8c5ea3df8a">
+    <name>Значение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Characteristic.ДополнительныеРеквизитыИСведения</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="9f2c3ab1-5b60-4994-a588-3e108a21405d" extendedConfigurationObject="79201015-bfae-463e-81f1-0ae2d3066f3f">
+    <name>Свойство</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>
